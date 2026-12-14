@@ -11,3 +11,18 @@ header{gap:16px}nav{gap:16px}nav>a{white-space:nowrap}.brand{flex-shrink:0}.pare
 
 /* Scholastics and contact resources */
 .contact-email{margin:12px 0;overflow-wrap:anywhere}.contact-email a{text-decoration:underline}.scholastics-page{max-width:1100px}.scholastic-coordinator{display:flex;align-items:center;gap:28px;padding:28px;background:var(--panel);border-top:4px solid var(--red);margin-bottom:40px}.scholastic-coordinator>img{width:150px;height:200px;object-fit:contain;flex-shrink:0}.scholastic-coordinator h2{font-size:32px;margin-bottom:10px}.scholastic-letter{background:#fff;color:#191919;padding:clamp(24px,5vw,55px);border-top:5px solid var(--red)}.scholastic-letter p{color:#333;line-height:1.75}.scholastic-letter h2{font-size:36px;color:#b81226}.scholastic-letter .text-link{color:#b81226;text-decoration:underline}.scholastic-forms{margin-top:48px}.scholastic-forms h2{font-size:32px}.scholastic-pdf{width:100%;height:780px;background:#fff;border:1px solid #555}@media(min-width:761px) and (max-width:1450px){header{flex-wrap:wrap}nav{width:100%;justify-content:space-between;gap:10px}html{scroll-padding-top:155px}}@media(max-width:600px){.scholastic-coordinator{align-items:flex-start;flex-direction:column;padding:22px}.scholastic-pdf{height:520px}}
+
+.shop-opening{padding:14px 18px;color:white;background:#bb1024;text-align:center;font-weight:800;font-size:clamp(16px,2vw,24px);margin-bottom:32px}
+.dawgs-community{max-width:1240px;padding-top:50px}
+.dawgs-community h1{font-size:clamp(38px,6vw,78px)}
+.community-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:30px}
+.community-links a{font-weight:bold;border-bottom:2px solid var(--red);padding:6px 0}
+.service-feature{background:linear-gradient(115deg,#19191d 55%,#490b14);border-top:4px solid var(--red);padding:clamp(20px,4vw,48px);display:grid;grid-template-columns:2fr 1fr;align-items:center;gap:28px}
+.service-feature p:not(.eyebrow){color:#eee;max-width:56ch}
+.service-feature time{border-left:1px solid #ffffff66;padding-left:26px;font-weight:bold}
+.service-feature time strong{display:block;font-size:clamp(42px,5vw,70px);line-height:1.25}
+.community-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.community-plans section{border-top:2px solid #81838a;padding-top:20px}
+.community-plans h2{font-size:28px;margin-bottom:14px}
+@media(min-width:761px){header nav{flex-wrap:wrap}header .about-menu{white-space:nowrap}}
+@media(max-width:760px){nav.open{max-height:calc(100dvh - 90px);overflow-y:auto}.service-feature,.community-plans{grid-template-columns:1fr}.service-feature time{grid-row:1;padding-left:14px;border-color:var(--red)}}
