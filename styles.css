@@ -26,3 +26,12 @@ header{gap:16px}nav{gap:16px}nav>a{white-space:nowrap}.brand{flex-shrink:0}.pare
 .community-plans h2{font-size:28px;margin-bottom:14px}
 @media(min-width:761px){header nav{flex-wrap:wrap}header .about-menu{white-space:nowrap}}
 @media(max-width:760px){nav.open{max-height:calc(100dvh - 90px);overflow-y:auto}.service-feature,.community-plans{grid-template-columns:1fr}.service-feature time{grid-row:1;padding-left:14px;border-color:var(--red)}}
+
+.event-panel{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(20px,4vw,58px);align-items:center;background:linear-gradient(115deg,#15161a 55%,#380e16);border-top:4px solid var(--red);padding:clamp(16px,3vw,40px);margin-bottom:36px}
+.event-panel>a img{display:block;width:100%;height:auto}
+.event-panel h2,.event-panel>div>h3{font-size:clamp(28px,3.4vw,48px);margin-bottom:18px}
+.event-panel p:not(.eyebrow){color:#eee}
+.event-panel .button{max-width:100%;overflow-wrap:anywhere;text-align:center}
+.service-rsvp{border:1px solid #93606a;padding:20px;margin:20px 0;background:#100d10}
+.service-rsvp h3{margin-bottom:14px;font-size:21px}
+@media(max-width:760px){.event-panel{grid-template-columns:minmax(0,1fr)}.event-panel>div{grid-row:1}.event-panel .button{padding-inline:12px}}
