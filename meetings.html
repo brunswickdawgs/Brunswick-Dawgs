@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#e21a2d" name="theme-color"/><meta content="Parents Info for Brunswick Dawgs football and cheer families." name="description"/><title>Parent Meeting Briefing Notes | Brunswick Dawgs</title><link href="assets/dawgs-logo.webp" rel="icon"/><link href="styles.css?v=26" rel="stylesheet"/><script defer="" src="script.js"></script><style>
+.family-guides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,28px);margin-top:24px}
+.family-guides a{display:flex;flex-direction:column;background:#17181c;border:1px solid #46474c;min-width:0}
+.family-guides img{display:block;width:100%;aspect-ratio:8.5/11;object-fit:contain;background:white}
+.family-guides span{display:flex;justify-content:space-between;gap:5px;padding:clamp(9px,1.6vw,22px);border-top:3px solid var(--red);font-size:clamp(13px,1.6vw,20px);font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.family-guides b{color:#ff5969}
+.family-guides a:hover{border-color:var(--red)}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="topline">BRUNSWICK, GEORGIA <span>ONE COMMUNITY. ONE DAWGS FAMILY.</span></div>
+<header><a aria-label="Brunswick Dawgs home" class="brand" href="index.html#home"><img alt="Brunswick Dawgs logo" height="64" src="assets/dawgs-logo.webp" width="64"/><span>BRUNSWICK DAWGS<small>FOOTBALL &amp; CHEER</small></span></a><button aria-controls="navigation" aria-expanded="false" class="menu">Menu ☰</button><nav aria-label="Main navigation" id="navigation"><a href="programs.html">Our programs</a><div class="about-menu"><a href="about.html">About Us</a><div class="submenu"><a href="about.html">Our Association</a><a href="board.html">Board Members</a></div></div><a href="sponsorships.html" rel="noopener" target="_blank">Sponsorships</a><a href="index.html#updates">Updates</a><a href="parents.html">Parents Info</a><a href="scholastics.html">Scholastics</a><div class="about-menu"><a href="community.html">Community</a><div class="submenu"><a href="community.html#service">Community Service</a><a href="community.html#fundraising">Fundraising</a><a href="community.html#bonding">Team Bonding</a><a href="community.html#trips">Trips</a></div></div><a href="merch.html">Merch Shop</a><a class="nav-cta" href="index.html#contact">Join the family </a></nav></header>
+<main id="main"><section class="section archive">
+<a class="text-link" href="parents.html">← Parents Info</a>
+<h1>Parent Meeting Briefing Notes</h1>
+<p>Select a highlighted date to open the meeting notes.</p>
+<div class="calendar-layout">
+<div class="calendar">
+<div class="month-row"><button aria-label="Previous month">‹</button><h2 id="month" aria-live="polite"></h2><button aria-label="Next month">›</button></div>
+<div class="days" id="days"></div>
+</div>
+<div class="meeting-list"><p class="eyebrow">MEETING ARCHIVE</p>
+<a href="assets/meeting-2026-12-13.pdf" data-date="2026-12-13" target="_blank" rel="noopener"><strong>December 13, 2026</strong><br>Parent &amp; Player Meeting<br><span>Open briefing PDF ↗</span></a>
+</div></div></section></main>
+<script>
+{
+ const meetings = [...document.querySelectorAll('[data-date]')];
+ const cursor = new Date(meetings[0].dataset.date.slice(0,7)+'-01T12:00:00');
+ const grid=document.querySelector('#days');
+ function showMonth(offset){
+ cursor.setMonth(cursor.getMonth()+offset);
+ const year=cursor.getFullYear(), month=cursor.getMonth();
+ const label=cursor.toLocaleDateString('en-US',{month:'long',year:'numeric'});
+ document.querySelector('#month').textContent=label;
+ grid.replaceChildren();
+ for(const day of ['Sun','Mon','Tue','Wed','Thu','Fri','Sat']){
+ const item=document.createElement('b');item.textContent=day;grid.append(item);
+ }
+ for(let i=0;i<cursor.getDay();i++)grid.append(document.createElement('span'));
+ const count=new Date(year,month+1,0).getDate();
+ for(let n=1;n<=count;n++){
+ const key=[year,String(month+1).padStart(2,'0'),String(n).padStart(2,'0')].join('-');
+ const link=meetings.find(a=>a.dataset.date===key);
+ const cell=link?link.cloneNode(false):document.createElement('span');
+ if(link)cell.setAttribute('aria-label','Open meeting briefing PDF for '+link.querySelector('strong').textContent);
+ cell.textContent=n;grid.append(cell);
+ }
+ if(!grid.querySelector('a')){
+ const note=document.createElement('small');note.textContent='No notes posted for this month.';grid.append(note);
+ }
+ }
+ document.querySelectorAll('.month-row button').forEach((button,i)=>button.onclick=()=>showMonth(i?1:-1));
+ showMonth(0);
+}
+</script><footer class="association-footer"><a href="about.html"><img alt="BYSA — Brunswick Youth Sports Association Inc." height="165" src="assets/bysa-logo.jpg" width="260"/></a><div><strong>Brunswick Youth Sports Association, Inc.</strong><p>Home of the Brunswick Dawgs Football &amp; Cheer Program</p><p>BYSA is our association. Brunswick Dawgs is our team name.</p><a href="board.html">Meet our board</a> · <a href="tel:+19128189290">912-818-9290</a><p>Brunswick, Georgia · <span id="year">2026</span></p><p><a href="https://www.facebook.com/share/1GzpEExdBz/?mibextid=wwXIfr" rel="noopener" target="_blank">Facebook</a> · <a href="https://groupme.com/join_group/118766034/83KVduDc" rel="noopener" target="_blank">GroupMe</a> · <a href="parents.html">Parents Info</a><a href="scholastics.html">Scholastics</a> · <a href="merch.html">Merch Shop</a></p></div></footer></body></html>
