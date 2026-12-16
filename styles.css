@@ -54,3 +54,8 @@ header{gap:16px}nav{gap:16px}nav>a{white-space:nowrap}.brand{flex-shrink:0}.pare
 .meeting-list strong{font-size:22px}
 @media(max-width:760px){.calendar-layout{grid-template-columns:1fr}}
 @media(min-width:761px){.news-grid.recruiting-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.recruiting-grid article:nth-child(-n+2) img{height:min(52vw,600px)}}
+
+.membership-2027{background:linear-gradient(105deg,#5e0010,#16070b 60%,#131416);border-block:2px solid #de142d;color:white;display:flex;justify-content:center;align-items:center;gap:clamp(16px,5vw,72px);padding:20px 5%;line-height:1.45}
+.membership-2027 strong{font-size:clamp(20px,2.2vw,32px);font-weight:900}
+.membership-2027 .button{max-width:100%;text-align:center}
+@media(max-width:760px){.membership-2027{flex-direction:column;text-align:center;gap:12px;padding:17px 12px}}
